@@ -1,3 +1,3 @@
 # Functions
 
-`module.New()`
+## module.New()
