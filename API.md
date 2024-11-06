@@ -121,3 +121,13 @@ game.Players.PlayerAdded:Connect(function(plr)
 	leaderstats:Reveal(plr,"Points")
 end)
 ```
+
+# Signals
+
+## NewLeaderstats
+
+Runs everytime module.New() is ran.
+
+## NewStat
+
+Runs everytime a new stat is created.
