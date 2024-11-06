@@ -91,3 +91,33 @@ game.Players.PlayerAdded:Connect(function(plr)
 	leaderstats:Conceal(plr)
 end)
 ```
+
+## module:Hide(plr,target)
+
+Hides the stat if it exists.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+        task.wait(1)
+	leaderstats:Hide(plr,"Points")
+end)
+```
+
+## module:Reveal(plr,target)
+
+Reveals the stat if it exists.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+        task.wait(1)
+	leaderstats:Hide(plr,"Points")
+        task.wait(1)
+	leaderstats:Reveal(plr,"Points")
+end)
+```
