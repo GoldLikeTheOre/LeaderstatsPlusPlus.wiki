@@ -19,6 +19,6 @@ local module = require(game.ServerScriptService["Leaderstats++"])
 
 game.Players.PlayerAdded:Connect(function(plr)
 	local leaderstats = module.New(plr)
-		:Create(plr,0,"Points","Number")
+	leaderstats:Create(plr,0,"Points","Number")
 end)
 ```
