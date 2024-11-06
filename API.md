@@ -78,3 +78,16 @@ game.Players.PlayerAdded:Connect(function(plr)
 	leaderstats:Destroy(plr,"Points",1)
 end)
 ```
+
+## module:Conceal(plr)
+
+Creates clones of all of that player's values and hides the original values. Every clone will have the value of "-".
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+	leaderstats:Conceal(plr)
+end)
+```
