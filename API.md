@@ -4,8 +4,8 @@
 
 Creates a leaderstats + hiddenstats folder in the given player instance.
 
-``local module = require(game.ServerScriptService["Leaderstats++"])
+```local module = require(game.ServerScriptService["Leaderstats++"])
 
 game.Players.PlayerAdded:Connect(function(plr)
 	local leaderstats = module.New(plr)
-end)``
+end)```
