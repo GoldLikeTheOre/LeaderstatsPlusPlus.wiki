@@ -1,1 +1,3 @@
-lazy
+# Functions
+
+`module.New()`
