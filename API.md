@@ -8,4 +8,4 @@ Creates a leaderstats + hiddenstats folder in the given player instance.
 
 game.Players.PlayerAdded:Connect(function(plr)
 	local leaderstats = module.New(plr)
-end)`
+end)
