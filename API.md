@@ -1,6 +1,6 @@
 # Functions
 
-## module.New(plr: Player)
+## module.New(plr)
 
 Creates a leaderstats + hiddenstats folder in the given player instance.
 ```lua 
@@ -11,6 +11,14 @@ game.Players.PlayerAdded:Connect(function(plr)
 end)
 ```
 
-## module.New(plr: Player)
+## module:Create(plr,value,name,class)
 
-Creates a leaderstats + hiddenstats folder in the given player instance.
+Creates a new stat in the leaderstats folder with the given parameters.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+		:Create(plr,0,"Points","Number")
+end)
+```
