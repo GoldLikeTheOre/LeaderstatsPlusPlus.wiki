@@ -8,7 +8,7 @@ local module = require(game.ServerScriptService["Leaderstats++"])
 
 game.Players.PlayerAdded:Connect(function(plr)
 	local leaderstats = module.New(plr)
-end)
+end)```
 
 ## module.New(plr: Player)
 
