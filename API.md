@@ -36,3 +36,45 @@ game.Players.PlayerAdded:Connect(function(plr)
 	leaderstats:Set(plr,"Points",1)
 end)
 ```
+
+## module:Increment(plr,target,value)
+
+Increases the value of the stat. If it doesn't exist, the stat is automatically created.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+	task.wait(1)
+	leaderstats:Increment(plr,"Points",1)
+end)
+```
+
+## module:Decrement(plr,target,value)
+
+Decreases the value of the stat. If it doesn't exist, the stat is automatically created.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+	task.wait(1)
+	leaderstats:Decrement(plr,"Points",1)
+end)
+```
+
+## module:Destroy(plr,target)
+
+Destroys the stat.
+```lua 
+local module = require(game.ServerScriptService["Leaderstats++"])
+
+game.Players.PlayerAdded:Connect(function(plr)
+	local leaderstats = module.New(plr)
+	leaderstats:Create(plr,0,"Points","Number")
+	task.wait(10)
+	leaderstats:Destroy(plr,"Points",1)
+end)
+```
